@@ -1,0 +1,34 @@
+[
+  {
+    "content": "Phase 1: Get integration playbook for Google OAuth",
+    "status": "in_progress"
+  },
+  {
+    "content": "Phase 1: Get UI/UX design guidelines from design_agent",
+    "status": "pending"
+  },
+  {
+    "content": "Phase 1: Backend - FastAPI structure, Mongo models (users, businesses, refresh_tokens), JWT auth, bcrypt, refresh tokens",
+    "status": "pending"
+  },
+  {
+    "content": "Phase 1: Backend - Google OAuth endpoints",
+    "status": "pending"
+  },
+  {
+    "content": "Phase 1: Frontend - clean architecture, dark theme system, routing, auth context, protected routes",
+    "status": "pending"
+  },
+  {
+    "content": "Phase 1: Frontend - Login, Register, Forgot Password pages, app shell with empty dashboard placeholder",
+    "status": "pending"
+  },
+  {
+    "content": "Phase 1: All user stories covered (E2E test with testing_agent_v3)",
+    "status": "pending"
+  },
+  {
+    "content": "Phase 1: Update plan.md and finish, hand off for Phase 2 confirmation",
+    "status": "pending"
+  }
+]
